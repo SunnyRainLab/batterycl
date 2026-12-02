@@ -1,5 +1,3 @@
-# BatteryCL
+# BatteryCL: Dual-Memory Representation and Adaptive Knowledge Reuse for Continual Battery State-of-Health Estimation
 
-Code repository for BatteryCL, a study on continual learning for battery state-of-health estimation.
-
-This repository serves as a placeholder during manuscript review.
+The code will be made available after peer review is complete.
